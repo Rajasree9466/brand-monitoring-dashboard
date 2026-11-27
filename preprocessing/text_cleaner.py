@@ -34,7 +34,7 @@ def clean_text(text):
 
 def preprocess_data():
     print("📥 Loading dataset...")
-    df = pd.read_csv("data/twitter_data.csv")
+   df = pd.read_csv("streaming/data/twitter_data.csv"))
 
     # Remove extra spaces in sentiment labels
     df["sentiment"] = df["sentiment"].str.strip()
@@ -46,7 +46,7 @@ def preprocess_data():
     df["sentiment_label"] = df["sentiment"]
 
     # Save processed data
-    df.to_csv("data/analyzed_twitter_data.csv", index=False)
+    df.to_csv("streaming/data/analyzed_twitter_data.csv", index=False)
 
     print("✅ Preprocessing completed successfully")
     print(df[["text", "sentiment_label"]].head())
